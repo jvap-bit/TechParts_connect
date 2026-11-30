@@ -1,0 +1,1 @@
+export function HeaderFactory({ plantName, status }) { return <header className="topbar"><div><span className="topbar-label">AMBIENTE DE TRABALHO</span><b>{plantName}</b></div><span className="connection"><i/> {status}</span></header> }

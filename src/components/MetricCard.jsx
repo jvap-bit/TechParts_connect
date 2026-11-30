@@ -1,0 +1,1 @@
+export function MetricCard({label,value,detail,icon,tone=''}) { return <article className={`metric-card ${tone}`}><div className="metric-top"><span>{label}</span><i>{icon}</i></div><strong>{value}</strong><small>{detail}</small></article> }
